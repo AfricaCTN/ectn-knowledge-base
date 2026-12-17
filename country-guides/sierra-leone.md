@@ -58,7 +58,7 @@ Reference example: [bill of lading](../examples/shipping-documents/bill-of-ladin
 ### Commercial Invoice
 
 Reference example: [commercial invoice](../examples/shipping-documents/commercial-invoice.pdf).
-- The commercial invoice must show the goods value, currency and Incoterm.
+- The commercial invoice must show the goods value, unit prices and quantities, invoice number, currency and Incoterm.
 
 ### Freight Invoice
 
